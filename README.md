@@ -14,3 +14,8 @@ conversa em linguagem simples.
 
 > Este repositório é a vitrine do projeto. O download mora no site;
 > o código-fonte abre como porta separada, em decisão do autor.
+
+
+![Interface do Quantum Forge](https://kauecampos1505.github.io/assets/prova/quantum-tela-real.jpg)
+
+Conheça também a [Philomela](https://kauecampos1505.github.io/philomela.html), treinador de IA local do mesmo autor.
